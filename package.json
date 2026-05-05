@@ -1,0 +1,12 @@
+{
+  "scripts": {
+    "build:catalog": "node scripts/build-catalog.mjs"
+  },
+  "dependencies": {
+    "vercel": "^50.9.6"
+  },
+  "devDependencies": {
+    "pdf-to-img": "^6.0.0",
+    "sharp": "^0.34.5"
+  }
+}
