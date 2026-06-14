@@ -366,7 +366,7 @@ function initCatalogGallery() {
     const grid = document.getElementById('gallery-grid');
     if (!grid) return;
 
-    const WHATSAPP = '919899501788';
+    const WHATSAPP = '919318352793';
     const PAGE_SIZE = 24;
 
     const filterButtons = document.querySelectorAll('.gallery__filter');
